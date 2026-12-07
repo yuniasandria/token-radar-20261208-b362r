@@ -1,8 +1,8 @@
 # Token Radar v3
 
-[![model](https://img.shields.io/badge/model-radar--3-green)](dashboard/app.js)
-[![board](https://img.shields.io/badge/board-198%20rows-blue)](board.json)
-[![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/yuniasandria/token-radar-20261208-b362r/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/yuniasandria/token-radar-20261208-b362r/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 The best token launch radar: a program that reads a sealed snapshot of every
 protocol DefiLlama tracks, ranks the pre-token ones by what their launch
@@ -62,3 +62,7 @@ odds refit the open row live), the filter, the live-token view and the
 - `vendor/makefun-board.ts` — make.fun's dossier library, byte for byte as shipped
 - `dashboard/` — the static page: `index.html`, `app.css`, `app.js`
 - `screenshots/` — the board, a protocol's detail view, and a filtered view
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
